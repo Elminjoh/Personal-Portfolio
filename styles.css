@@ -620,9 +620,11 @@ h1, h2, h3, h4, h5, h6 {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    background: rgba(255, 255, 255, 0.18);
+    /* Solid, so the label stays readable on both light and dark screenshots */
+    background: rgba(15, 23, 42, 0.8);
     backdrop-filter: blur(4px);
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
     padding: 0.3rem 0.75rem;
     border-radius: 20px;
     font-size: 0.75rem;
@@ -759,6 +761,16 @@ h1, h2, h3, h4, h5, h6 {
     background-color: transparent;
     border-color: var(--primary-color);
     color: var(--primary-color);
+}
+
+/* Placeholder until a project's live link is available */
+.project-action-btn--soon,
+.project-action-btn--soon:hover {
+    background-color: transparent;
+    color: var(--text-secondary, #6b7280);
+    border: 2px dashed var(--border-color);
+    cursor: default;
+    transform: none;
 }
 
 /* Contact Section */

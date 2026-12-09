@@ -6,7 +6,7 @@
     <title>Njoh Elmi Mtanase | Full-Stack Developer</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Njoh Elmi Mtanase - Full-Stack Developer and Computer Science graduate based in Nottingham, UK. I build full-stack web apps, including my personal projects ElmiViceAI, an AI chatbot and booking platform, and BallonRank, a grassroots football ranking platform. Eager to grow in the tech industry.">
+    <meta name="description" content="Njoh Elmi Mtanase - Full-Stack Developer and Computer Science graduate based in Nottingham, UK. I build full-stack web apps, including my personal projects ElmiViceAI, an AI chatbot and booking platform, and BallonRank, a fantasy football app for real Sunday-league teams. Eager to grow in the tech industry.">
     <meta name="keywords" content="Njoh Elmi Mtanase, Full-Stack Developer, Web Developer, AI Chatbots, ElmiViceAI, BallonRank, Next.js, React, TypeScript, JavaScript, Node.js, Prisma, Portfolio, Nottingham, UK, Software Developer">
     <meta name="author" content="Njoh Elmi Mtanase">
     <meta name="robots" content="index, follow">
@@ -91,8 +91,8 @@
                     <p class="hero-description">
                         I design and build full-stack web apps that solve real problems. I'm currently
                         developing two personal projects: <strong>ElmiViceAI</strong>, an AI chatbot and
-                        automated booking platform, and <strong>BallonRank</strong>, a grassroots football
-                        ranking and community platform. I'm a Computer Science graduate (2:1) who learns fast,
+                        automated booking platform, and <strong>BallonRank</strong>, a fantasy football
+                        app for real Sunday-league teams. I'm a Computer Science graduate (2:1) who learns fast,
                         ships often, and is eager to grow with a forward-thinking team in the tech industry 🚀
                     </p>
                     <div class="hero-buttons">
@@ -135,7 +135,7 @@
                         full-stack developer who turns ideas into real, working products. I'm currently
                         building two personal projects end to end: <strong>ElmiViceAI</strong>, an AI chatbot and booking platform that
                         handles customer conversations and appointments 24/7, and <strong>BallonRank</strong>,
-                        a grassroots football ranking and community platform 💻.
+                        a fantasy football app where every player is someone you actually play with 💻.
                     </p>
                     <p class="about-description">
                         I work comfortably across the stack — from clean, responsive front ends to
@@ -348,7 +348,7 @@
     <section id="projects" class="projects">
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">A selection of projects I've designed and built — including two personal platforms I'm actively developing</p>
+            <p class="section-subtitle">A selection of projects I've designed and built — client websites and systems, plus two personal platforms I'm actively developing</p>
             <div class="projects-grid">
 
                 <!-- Featured Project: ElmiViceAI (personal project) -->
@@ -371,7 +371,7 @@
                             and booking platform that handles customer conversations and appointment scheduling
                             24/7 without human input.
                             <br>✅ AI chatbot that answers questions, qualifies leads and books appointments
-                            <br>✅ Web, SMS, WhatsApp and email channels integrated via REST APIs into one admin dashboard
+                            <br>✅ Embeddable website chat widget with email confirmations and reminders, all managed from one admin dashboard
                             <br>✅ Real-time analytics on conversation trends, booking rates, revenue and customer intent
                             <br>✅ Self-serve onboarding so non-technical users can brand and embed the chatbot with one line of code
                         </p>
@@ -398,7 +398,7 @@
                 <div class="project-card project-card--featured">
                     <div class="project-image project-image--tall">
                         <span class="featured-badge"><i class="fas fa-star"></i> Personal Project</span>
-                        <img src="images/ballonrank.jpg" alt="BallonRank player ranking card showing an ID-verified player profile and stats">
+                        <img src="images/ballonrank-home.webp" alt="BallonRank landing page: fantasy football for your real team">
                         <div class="project-overlay">
                             <div class="project-links">
                                 <a href="https://www.ballonrank.com/" target="_blank" rel="noopener" class="project-link" aria-label="View Live">
@@ -408,16 +408,17 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">BallonRank — Grassroots Football Ranking &amp; Community Platform</h3>
+                        <h3 class="project-title">BallonRank — Fantasy Football for Real Sunday-League Teams</h3>
                         <p class="project-description">
                             A personal project I'm actively developing (2026 – present), built end to end from
-                            concept to live deployment. Grassroots footballers get ranked, compete with friends
-                            and find games to play — think fantasy league meets real, verified stats.
-                            <br>✅ Composite ranking algorithm combining match performance, physical metrics, scout evaluations and competition level into one verified player score
-                            <br>✅ Verified stats pipeline that cross-checks player data against coach confirmations and league records
-                            <br>✅ Scout network where verified coaches and scouts rate players across six dimensions
-                            <br>✅ Private leagues with live standings and a pickup game finder filtered by skill level
-                            <br>✅ Stripe subscriptions, auth, push notifications &amp; rate limiting
+                            concept to live deployment. It works like Fantasy Premier League, except every player
+                            in the game is someone you actually play with: players join their team's league, pick
+                            a squad and starting XI, and score points from real match results.
+                            <br>✅ Private leagues joined with a 6-character code or invite link, with the league's members as the player pool
+                            <br>✅ Squad builder with up to 30 players, nine formations and a drag-and-drop starting XI with subs
+                            <br>✅ Scoring engine that awards points by the position a player is picked in, with captains, auto-subs and clean sheets worked out from the score
+                            <br>✅ Selection locks before kick-off and reopens once the result is in; players report their own stats and a teammate approves them
+                            <br>✅ Season tables with per-gameweek breakdowns, Supabase Auth, and game rules unit tested with Vitest
                         </p>
                         <div class="project-tech">
                             <span class="tech-tag">Next.js</span>
@@ -425,7 +426,7 @@
                             <span class="tech-tag">TypeScript</span>
                             <span class="tech-tag">Prisma</span>
                             <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">Stripe</span>
+                            <span class="tech-tag">Supabase</span>
                             <span class="tech-tag">Tailwind CSS</span>
                         </div>
                         <div class="project-actions">
@@ -439,10 +440,84 @@
                     </div>
                 </div>
 
+                <!-- Client Project: Car Dealership -->
+                <div class="project-card project-card--featured">
+                    <div class="project-image project-image--tall">
+                        <span class="featured-badge"><i class="fas fa-briefcase"></i> Client Project</span>
+                        <img src="images/car-dealership.webp" alt="Car dealership website home page with a search bar for make, body type and budget">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Car Dealership Website &amp; Sales System</h3>
+                        <p class="project-description">
+                            A full-stack showroom website and dealer management system for a used-car
+                            dealership (client project, launching soon). Customers search the stock, book
+                            viewings and test drives, and offer their own car for sale; staff run stock,
+                            leads and sales from one admin panel.
+                            <br>✅ Stock search with filters for make, model, budget, mileage, fuel, gearbox and features
+                            <br>✅ Viewing &amp; test-drive booking with server-side slot checks, so a car is never double-booked
+                            <br>✅ Separate customer and staff accounts using signed JWT sessions with different audiences
+                            <br>✅ Role-based admin panel (Admin / Sales / Editor) for inventory, leads, sales and "sell your car" offers
+                            <br>✅ CSV exports, a 12-month sales chart, email &amp; SMS alerts, and unit tests with Vitest
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Prisma</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-actions">
+                            <!-- Live link coming soon: swap this span for <a href="https://..." target="_blank" rel="noopener" class="project-action-btn"><i class="fas fa-external-link-alt"></i> View Live</a> -->
+                            <span class="project-action-btn project-action-btn--soon"><i class="fas fa-clock"></i> Live Site Coming Soon</span>
+                            <button type="button" class="project-action-btn project-action-btn--ghost gallery-trigger" data-gallery="cardealership">
+                                <i class="fas fa-images"></i> View Screenshots
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Client Project: Hair Booking Website -->
+                <div class="project-card project-card--featured">
+                    <div class="project-image project-image--tall">
+                        <span class="featured-badge"><i class="fas fa-briefcase"></i> Client Project</span>
+                        <img src="images/hair-booking.webp" alt="Hairstylist booking website home page">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hairstylist Booking Website &amp; Admin Panel</h3>
+                        <p class="project-description">
+                            A booking website and admin panel for a self-employed hairstylist (client project,
+                            launching soon). Clients browse prices and the gallery, then book a time that
+                            genuinely fits their style; the stylist confirms in one tap and manages everything
+                            from their phone.
+                            <br>✅ 4-step booking flow that only offers start times where the whole appointment fits
+                            <br>✅ Double-booking prevented with a Postgres advisory lock and a re-check inside the transaction
+                            <br>✅ Instant email notifications (Resend) and a private iCal feed that syncs to the stylist's phone calendar
+                            <br>✅ Mobile-friendly admin: bookings, weekly availability, prices, gallery, reviews and site content
+                            <br>✅ Five colour palettes and three font pairings with contrast checks, plus DST-safe UK time handling
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Prisma</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-actions">
+                            <!-- Live link coming soon: swap this span for <a href="https://..." target="_blank" rel="noopener" class="project-action-btn"><i class="fas fa-external-link-alt"></i> View Live</a> -->
+                            <span class="project-action-btn project-action-btn--soon"><i class="fas fa-clock"></i> Live Site Coming Soon</span>
+                            <button type="button" class="project-action-btn project-action-btn--ghost gallery-trigger" data-gallery="hairbooking">
+                                <i class="fas fa-images"></i> View Screenshots
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Project 1 -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/awsworth-villa-badge.jpg" alt="awsworthvillafc">
+                        <img src="images/awsworth-villa.webp" alt="Awsworth Villa FC website home page with the next match and latest result">
                         <div class="project-overlay">
                             <div class="project-links">
                                 <a href="https://www.awsworthvillafc.com/" target="_blank" rel="noopener" class="project-link" aria-label="View Live">
@@ -453,19 +528,25 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Awsworth Villa Football Club Website </h3>
+                        <h3 class="project-title">Awsworth Villa Football Club Website</h3>
                         <p class="project-description">
-                            <br>✅Responsive design that works perfectly on all devices
-                            <br>✅ User authentication system with secure login/register functionality
-                            <br>✅ Admin dashboard for easy content management
-                            <br>✅ Dynamic data integration pulling live fixtures, results & league standings
-                            <br>✅ Complete club information including team details, contacts & pitch location
-                            <br>The website serves as a central hub for supporters to stay updated with everything happening at the club, from upcoming matches to the latest results and league positions.
+                            The live website for Awsworth Villa FC, a Nottingham club founded in 1963 that plays
+                            in the Notts Senior League. I rebuilt it from a static site into a full-stack Next.js
+                            app that the club runs itself.
+                            <br>✅ Next match, results, fixtures, league table, squad, news and sponsors, all managed in-house
+                            <br>✅ Admin panel for players, coaches, matches, the league table, news, sponsors, staff and seasons
+                            <br>✅ AI chat assistant (Claude API) that answers supporters' questions from the club's live fixtures and results, with rate limiting
+                            <br>✅ Firebase authentication and Firestore, with image uploads through Cloudinary
+                            <br>✅ Responsive, mobile-first design with a generated sitemap for SEO
                         </p>
                         <div class="project-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Cloudinary</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Claude API</span>
                         </div>
                         <div class="project-actions">
                             <a href="https://www.awsworthvillafc.com/" target="_blank" rel="noopener" class="project-action-btn">
@@ -575,7 +656,7 @@
                 <div class="service-card">
                     <div class="service-icon"><i class="fas fa-chart-line"></i></div>
                     <h3>Analytics &amp; Automation</h3>
-                    <p>Real-time dashboards plus multi-channel support across web, WhatsApp, SMS and email — so every conversation and booking is captured in one place.</p>
+                    <p>Real-time dashboards plus website chat and email notifications — so every conversation and booking is captured in one place.</p>
                 </div>
             </div>
 

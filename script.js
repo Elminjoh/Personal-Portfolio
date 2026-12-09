@@ -391,19 +391,33 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('DOMContentLoaded', function() {
     const galleries = {
         elmiviceai: [
-            { src: 'images/evai-landing.jpg', caption: 'ElmiViceAI landing page — AI solutions that grow your business' },
             { src: 'images/elmiviceai.jpg', caption: 'Admin dashboard — conversations, bookings and revenue at a glance' },
             { src: 'images/evai-branding.jpg', caption: 'Widget branding studio with a live chat preview' },
             { src: 'images/evai-chatbot.jpg', caption: 'The AI chatbot widget in action' },
             { src: 'images/evai-embed.jpg', caption: 'One-line embed code to add the chatbot to any website' }
         ],
         ballonrank: [
-            { src: 'images/ballonrank.jpg', caption: 'Player ranking card with an ID-verified profile' },
-            { src: 'images/ballonrank-score.jpg', caption: 'Score breakdown, measurables and highlight reels' },
-            { src: 'images/ballonrank-projection.jpg', caption: 'AI-projected next score, coach assessments and injury risk' },
-            { src: 'images/ballonrank-leagues.jpg', caption: 'Community leagues — create one and compete with your mates' },
-            { src: 'images/ballonrank-sessions.jpg', caption: 'Open play & training sessions near you' },
-            { src: 'images/ballonrank-scout.jpg', caption: 'Scout dashboard — search, watchlists and shortlists' }
+            { src: 'images/ballonrank-home.webp', caption: 'Landing page — fantasy football where every player is someone you actually play with' },
+            { src: 'images/ballonrank-rules.webp', caption: 'Scoring rules — points depend on the position a player is picked in, with captains and auto-subs' },
+            { src: 'images/ballonrank-signup.webp', caption: 'Sign-up creates the player profile that teammates pick from' },
+            { src: 'images/ballonrank-mobile.webp', caption: 'Landing page on a phone' },
+            { src: 'images/ballonrank-mobile-rules.webp', caption: 'Scoring rules on a phone' }
+        ],
+        cardealership: [
+            { src: 'images/car-dealership.webp', caption: 'Home page with a quick search by make, body type and budget' },
+            { src: 'images/car-dealership-search.webp', caption: 'Stock search with filters for make, budget, fuel, gearbox and features' },
+            { src: 'images/car-dealership-booking.webp', caption: 'Booking a viewing or test drive — only free slots are shown' },
+            { src: 'images/car-dealership-admin.webp', caption: 'Admin dashboard — stock value, leads, appointments and a 12-month sales chart' },
+            { src: 'images/car-dealership-roles.webp', caption: 'Role-based admin — each member of staff only sees what they need' },
+            { src: 'images/car-dealership-offer.webp', caption: 'Sell your car — the dealer\'s offer appears in the customer\'s account' }
+        ],
+        hairbooking: [
+            { src: 'images/hair-booking.webp', caption: 'Home page — one of five colour palettes the owner can switch between' },
+            { src: 'images/hair-booking-calendar.webp', caption: 'Booking calendar that only offers times where the whole appointment fits' },
+            { src: 'images/hair-booking-confirm.webp', caption: 'Check and send — the slot is held as soon as the request is sent' },
+            { src: 'images/hair-booking-admin.webp', caption: 'Admin dashboard — requests to confirm, today and the week ahead' },
+            { src: 'images/hair-booking-email.webp', caption: 'Instant email to the stylist with confirm, WhatsApp and calendar buttons' },
+            { src: 'images/hair-booking-mobile.webp', caption: 'The whole admin panel works on a phone' }
         ]
     };
 
